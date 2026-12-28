@@ -1,0 +1,15 @@
+{
+  "name": "To-do A",
+  "short_name": "To-do A",
+  "description": "Paul's to-do list. Today, Soon, Someday.",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F1EC",
+  "theme_color": "#F3F1EC",
+  "icons": [
+    { "src": "icons/icon-180.png?v=fbae99", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-192.png?v=fbae99", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png?v=fbae99", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png?v=fbae99", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
