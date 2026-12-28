@@ -1,7 +1,7 @@
 // To-do offline cache. Feeling App pattern: versioned, cache first, refreshed in the background.
 // The Pages workflow replaces CACHE with the commit on every publish, so phones pick up the
 // new files on the next launch. The value here is only used locally.
-const CACHE = 'todoatrial-049569a3ce6d';
+const CACHE = 'todoatrial-5ecb8ac89e09';
 const FILES = [
   './',
   './index.html',
